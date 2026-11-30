@@ -1,0 +1,14 @@
+feature_group,decision,reason
+"Sale record: units, land/gross sqft, year built, class at sale, tax class",Safe,Physical description known at sale; class is 'at time of sale'.
+Sale record: BUILDING CLASS / TAX CLASS AT PRESENT,Dropped,'Present' = after the sale (as of roll date); could reflect post-sale changes.
+"PLUTO physical: lot/building area, floors, frontage, FAR, zoning",Safe (caveat),Slow-changing; 2026 snapshot may differ for lots redeveloped after the sale (rare).
+"PLUTO assessed values: assessland, assesstot, exempttot",Dropped (leakage),"Set by DOF partly from recent sale prices, values post-date many sales."
+"PLUTO yearalter1/2, bldgclass, landuse, owner name",Dropped,Can be recorded after the sale / identify owner; class at sale used instead.
+"Location: lat/lon, distance to CBD, subway, parks, schools",Safe,Static geography; computed from coordinates only.
+ACS 2015-19 demographics (tract),Safe,"Published Dec 2020; describes 2015-19, i.e. before the sales period."
+NYPD complaints 2019 (precinct),Safe,Pre-period year only.
+"Mortgage rate, HPI, unemployment, CPI",Safe (lagged),Aligned to the date each figure was published (1 week / 2-5 month lags).
+Neighbourhood / zip / building past-sales means,Safe (by construction),Only sales in the 12 full months BEFORE the sale month; own sale & same month excluded.
+Previous sale of the same unit,Safe,Only resales >= 30 days earlier (public record by then); <30-day duplicates removed.
+"Price per sqft, any price ratio of the current sale",Not created,Direct function of the target.
+Mortgage amount / transfer tax / listing price,Not available,Not in the data; would leak.

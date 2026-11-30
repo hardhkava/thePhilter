@@ -1,0 +1,9 @@
+step,rows_remaining
+All rows in 25 files,415855
+"Residential categories (01-04, 09, 10, 12, 13, 15, 17)",361887
+"Price > $10,000 (drops $0 deeds / family transfers)",247129
+Exact duplicate records removed,244735
+Package sales removed (same price+date on >1 lot in a block),239915
+"Non-residential condo lots (parking/storage/commercial, DOF roll)",239912
+Near-duplicate resales of the same unit < 30 days apart,239461
+Non-market: price < 10% of comparable past-sales level,238395

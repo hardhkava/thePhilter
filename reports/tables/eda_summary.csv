@@ -1,0 +1,11 @@
+,value
+rows,238395
+features_available,108
+date_min,2020-01-01
+date_max,2024-12-31
+boroughs,5
+neighbourhoods,253
+zip_codes,183
+median_price,755000.0
+price_skew_raw,23.785241380850866
+price_skew_log,0.46198500703296513
