@@ -1,0 +1,19 @@
+model,params,val_RMSE_log,fit_s
+Decision Tree,"{""max_depth"": 10, ""min_samples_leaf"": 10}",0.39430419062986344,16.396542072296143
+Decision Tree,"{""max_depth"": 10, ""min_samples_leaf"": 30}",0.39589976427574664,14.276837825775146
+Decision Tree,"{""max_depth"": 14, ""min_samples_leaf"": 10}",0.3905604625496611,17.324357986450195
+Decision Tree,"{""max_depth"": 14, ""min_samples_leaf"": 30}",0.38654583316676566,14.817861795425415
+Decision Tree,"{""max_depth"": 18, ""min_samples_leaf"": 10}",0.399009310756232,19.138611316680908
+Decision Tree,"{""max_depth"": 18, ""min_samples_leaf"": 30}",0.3877964960605831,16.923434257507324
+Decision Tree,"{""max_depth"": 24, ""min_samples_leaf"": 10}",0.40911136213932486,19.773956775665283
+Decision Tree,"{""max_depth"": 24, ""min_samples_leaf"": 30}",0.3891068216596867,16.37920045852661
+Random Forest,"{""max_features"": 0.3}",0.3472424060971683,65.28906083106995
+Random Forest,"{""max_features"": 0.5}",0.34727581007965114,151.4722077846527
+AdaBoost,"{""max_depth"": 8, ""learning_rate"": 0.5}",0.504019046447375,550.7472341060638
+AdaBoost,"{""max_depth"": 12, ""learning_rate"": 0.5}",0.4078396478239331,853.3917984962463
+Gradient Boosting,"{""max_leaf_nodes"": 63, ""max_iter"": 800}",0.33476339318826726,75.44205141067505
+Gradient Boosting,"{""max_leaf_nodes"": 127, ""max_iter"": 800}",0.3350782966288521,103.80238127708435
+XGBoost,"{""max_depth"": 6, ""n_estimators"": 1159}",0.33284755683686806,60.90188217163086
+XGBoost,"{""max_depth"": 9, ""n_estimators"": 480}",0.3337420132284906,40.354692459106445
+LightGBM,"{""num_leaves"": 63, ""n_estimators"": 1620}",0.3328544485139332,34.20044827461243
+LightGBM,"{""num_leaves"": 255, ""n_estimators"": 773}",0.33365987745663456,40.448787212371826

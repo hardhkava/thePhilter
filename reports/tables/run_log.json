@@ -1,0 +1,30 @@
+{
+  "imputation": "median",
+  "pca_components_95": 76,
+  "tuned_params": {
+    "Decision Tree": {
+      "max_depth": 14,
+      "min_samples_leaf": 30
+    },
+    "Random Forest": {
+      "max_features": 0.3
+    },
+    "AdaBoost": {
+      "max_depth": 12,
+      "learning_rate": 0.5
+    },
+    "Gradient Boosting": {
+      "max_leaf_nodes": 63,
+      "max_iter": 800
+    },
+    "XGBoost": {
+      "max_depth": 6,
+      "n_estimators": 1159
+    },
+    "LightGBM": {
+      "num_leaves": 63,
+      "n_estimators": 1620
+    }
+  },
+  "luxury_threshold": 1175000.000000001
+}

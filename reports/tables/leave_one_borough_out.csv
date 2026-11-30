@@ -1,0 +1,6 @@
+held_out_borough,RMSE_log_unseen,RMSE_log_seen,MdAPE_unseen_%,MdAPE_seen_%
+Bronx,0.3994,0.3651,15.7072,16.0694
+Brooklyn,0.4344,0.364,21.5793,15.6359
+Manhattan,0.5406,0.3789,28.0894,14.9655
+Queens,0.3299,0.3015,18.0439,13.861
+Staten Island,0.3127,0.2814,11.994,12.3805
