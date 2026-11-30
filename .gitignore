@@ -1,0 +1,33 @@
+# Data (PLUTO alone is ~460 MB; GitHub rejects files > 100 MB)
+data/raw/
+data/interim/
+data/processed/
+data/external/
+
+# Trained models / large outputs
+models/*.pkl
+models/*.joblib
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Run logs
+reports/*_log.txt
+
+# Office temp/lock files
+~$*
+
+# Report source (the PDF is committed)
+docs/*.docx

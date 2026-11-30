@@ -1,0 +1,17 @@
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+xgboost>=2.0
+lightgbm>=4.3
+shap>=0.46
+statsmodels>=0.14
+matplotlib>=3.8
+openpyxl>=3.1
+pyarrow>=15
+joblib>=1.4
+streamlit>=1.40
+plotly>=5.24
+python-pptx>=1.0
+python-docx>=1.1
+uvicorn>=0.52  # older versions can break Streamlit's browser connection
