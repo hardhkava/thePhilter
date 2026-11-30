@@ -1,0 +1,169 @@
+model,dimension,group,MdAPE_%,median_bias_log,n
+Neighbourhood median,borough_name,Bronx,31.25,-0.0883,3144
+Neighbourhood median,borough_name,Brooklyn,36.0,-0.0828,10409
+Neighbourhood median,borough_name,Manhattan,51.0664,-0.0025,11354
+Neighbourhood median,borough_name,Queens,30.9463,-0.0488,13299
+Neighbourhood median,borough_name,Staten Island,22.2907,-0.1078,4190
+Neighbourhood median,cat_group,1-3 Family,27.3868,-0.2246,18621
+Neighbourhood median,cat_group,Co-op,61.2903,0.4124,11802
+Neighbourhood median,cat_group,Condo,36.8421,-0.0247,11973
+Neighbourhood median,price_decile,D1,150.0,0.9163,4265
+Neighbourhood median,price_decile,D10,62.4684,-0.98,4240
+Neighbourhood median,price_decile,D2,65.4676,0.5036,4413
+Neighbourhood median,price_decile,D3,30.8811,0.2524,4127
+Neighbourhood median,price_decile,D4,16.8612,0.0683,4199
+Neighbourhood median,price_decile,D5,17.4517,-0.062,4264
+Neighbourhood median,price_decile,D6,22.9911,-0.1671,4171
+Neighbourhood median,price_decile,D7,27.2567,-0.2532,4381
+Neighbourhood median,price_decile,D8,29.6234,-0.3283,4100
+Neighbourhood median,price_decile,D9,39.4359,-0.4907,4236
+Neighbourhood median,segment,distressed/low (bottom 5%),216.0357,1.1507,2152
+Neighbourhood median,segment,luxury (top 5%),73.4497,-1.3261,2142
+Neighbourhood median,segment,middle 90%,31.7647,-0.0619,38102
+Ridge,borough_name,Bronx,18.0051,-0.0805,3144
+Ridge,borough_name,Brooklyn,19.0644,-0.0191,10409
+Ridge,borough_name,Manhattan,25.4892,0.0644,11354
+Ridge,borough_name,Queens,15.8507,-0.0367,13299
+Ridge,borough_name,Staten Island,15.3251,-0.0807,4190
+Ridge,cat_group,1-3 Family,16.341,-0.0635,18621
+Ridge,cat_group,Co-op,22.4541,0.0144,11802
+Ridge,cat_group,Condo,19.5764,0.032,11973
+Ridge,price_decile,D1,26.8046,0.2088,4265
+Ridge,price_decile,D10,30.458,-0.2746,4240
+Ridge,price_decile,D2,20.7089,0.0731,4413
+Ridge,price_decile,D3,20.2629,0.1037,4127
+Ridge,price_decile,D4,15.6177,0.0018,4199
+Ridge,price_decile,D5,15.5143,-0.0374,4264
+Ridge,price_decile,D6,14.5566,-0.0414,4171
+Ridge,price_decile,D7,14.99,-0.0412,4381
+Ridge,price_decile,D8,16.6636,-0.0863,4100
+Ridge,price_decile,D9,20.1366,-0.1387,4236
+Ridge,segment,distressed/low (bottom 5%),39.6516,0.324,2152
+Ridge,segment,luxury (top 5%),35.9224,-0.3633,2142
+Ridge,segment,middle 90%,17.5295,-0.0236,38102
+Decision Tree,borough_name,Bronx,18.314,-0.0534,3144
+Decision Tree,borough_name,Brooklyn,19.2344,-0.0611,10409
+Decision Tree,borough_name,Manhattan,19.9631,0.0044,11354
+Decision Tree,borough_name,Queens,15.9602,-0.0599,13299
+Decision Tree,borough_name,Staten Island,15.435,-0.0758,4190
+Decision Tree,cat_group,1-3 Family,17.4666,-0.086,18621
+Decision Tree,cat_group,Co-op,18.5173,-0.0048,11802
+Decision Tree,cat_group,Condo,17.2849,-0.0184,11973
+Decision Tree,price_decile,D1,21.7878,0.1571,4265
+Decision Tree,price_decile,D10,27.584,-0.2189,4240
+Decision Tree,price_decile,D2,20.1877,0.0707,4413
+Decision Tree,price_decile,D3,16.67,0.0792,4127
+Decision Tree,price_decile,D4,13.1197,-0.0229,4199
+Decision Tree,price_decile,D5,15.0589,-0.0648,4264
+Decision Tree,price_decile,D6,15.4422,-0.082,4171
+Decision Tree,price_decile,D7,15.4668,-0.0867,4381
+Decision Tree,price_decile,D8,18.7325,-0.1482,4100
+Decision Tree,price_decile,D9,21.5483,-0.1698,4236
+Decision Tree,segment,distressed/low (bottom 5%),33.8031,0.2772,2152
+Decision Tree,segment,luxury (top 5%),29.017,-0.2322,2142
+Decision Tree,segment,middle 90%,16.9365,-0.0521,38102
+Random Forest,borough_name,Bronx,16.8788,-0.0935,3144
+Random Forest,borough_name,Brooklyn,16.5194,-0.0617,10409
+Random Forest,borough_name,Manhattan,15.5415,0.0034,11354
+Random Forest,borough_name,Queens,14.301,-0.0685,13299
+Random Forest,borough_name,Staten Island,13.7035,-0.0962,4190
+Random Forest,cat_group,1-3 Family,16.0703,-0.0994,18621
+Random Forest,cat_group,Co-op,16.2758,-0.0104,11802
+Random Forest,cat_group,Condo,12.9564,-0.0219,11973
+Random Forest,price_decile,D1,18.7452,0.1268,4265
+Random Forest,price_decile,D10,22.034,-0.197,4240
+Random Forest,price_decile,D2,16.6126,0.0406,4413
+Random Forest,price_decile,D3,13.6214,0.0507,4127
+Random Forest,price_decile,D4,11.3619,-0.0333,4199
+Random Forest,price_decile,D5,13.0507,-0.0814,4264
+Random Forest,price_decile,D6,13.8244,-0.0944,4171
+Random Forest,price_decile,D7,14.2028,-0.0902,4381
+Random Forest,price_decile,D8,16.3566,-0.1342,4100
+Random Forest,price_decile,D9,17.96,-0.1473,4236
+Random Forest,segment,distressed/low (bottom 5%),27.9924,0.2362,2152
+Random Forest,segment,luxury (top 5%),24.8949,-0.2365,2142
+Random Forest,segment,middle 90%,14.5796,-0.0584,38102
+AdaBoost,borough_name,Bronx,30.375,-0.2924,3144
+AdaBoost,borough_name,Brooklyn,25.1343,-0.2013,10409
+AdaBoost,borough_name,Manhattan,21.3,-0.0075,11354
+AdaBoost,borough_name,Queens,25.6492,-0.2429,13299
+AdaBoost,borough_name,Staten Island,30.2586,-0.3348,4190
+AdaBoost,cat_group,1-3 Family,31.0466,-0.3335,18621
+AdaBoost,cat_group,Co-op,21.9025,-0.0391,11802
+AdaBoost,cat_group,Condo,19.0172,-0.0943,11973
+AdaBoost,price_decile,D1,21.6733,0.1274,4265
+AdaBoost,price_decile,D10,29.5151,-0.3056,4240
+AdaBoost,price_decile,D2,19.1696,-0.0516,4413
+AdaBoost,price_decile,D3,23.0247,-0.0976,4127
+AdaBoost,price_decile,D4,26.3599,-0.2121,4199
+AdaBoost,price_decile,D5,28.0134,-0.2754,4264
+AdaBoost,price_decile,D6,26.0702,-0.2605,4171
+AdaBoost,price_decile,D7,25.6715,-0.2471,4381
+AdaBoost,price_decile,D8,27.5838,-0.2949,4100
+AdaBoost,price_decile,D9,27.9037,-0.2939,4236
+AdaBoost,segment,distressed/low (bottom 5%),30.3178,0.2478,2152
+AdaBoost,segment,luxury (top 5%),30.0301,-0.3145,2142
+AdaBoost,segment,middle 90%,25.1035,-0.2029,38102
+Gradient Boosting,borough_name,Bronx,16.303,-0.0829,3144
+Gradient Boosting,borough_name,Brooklyn,15.7067,-0.0514,10409
+Gradient Boosting,borough_name,Manhattan,15.2415,-0.0103,11354
+Gradient Boosting,borough_name,Queens,14.0028,-0.0628,13299
+Gradient Boosting,borough_name,Staten Island,12.4572,-0.0838,4190
+Gradient Boosting,cat_group,1-3 Family,15.0765,-0.089,18621
+Gradient Boosting,cat_group,Co-op,16.1323,-0.0161,11802
+Gradient Boosting,cat_group,Condo,12.6943,-0.0256,11973
+Gradient Boosting,price_decile,D1,18.2972,0.1242,4265
+Gradient Boosting,price_decile,D10,20.7363,-0.1647,4240
+Gradient Boosting,price_decile,D2,16.288,0.0333,4413
+Gradient Boosting,price_decile,D3,13.4731,0.0358,4127
+Gradient Boosting,price_decile,D4,11.6853,-0.0349,4199
+Gradient Boosting,price_decile,D5,12.3262,-0.068,4264
+Gradient Boosting,price_decile,D6,12.4081,-0.0827,4171
+Gradient Boosting,price_decile,D7,13.472,-0.0878,4381
+Gradient Boosting,price_decile,D8,15.7936,-0.1242,4100
+Gradient Boosting,price_decile,D9,17.1694,-0.1386,4236
+Gradient Boosting,segment,distressed/low (bottom 5%),25.6139,0.2127,2152
+Gradient Boosting,segment,luxury (top 5%),22.218,-0.1874,2142
+Gradient Boosting,segment,middle 90%,14.0384,-0.0568,38102
+XGBoost,borough_name,Bronx,15.6704,-0.0852,3144
+XGBoost,borough_name,Brooklyn,15.6126,-0.0516,10409
+XGBoost,borough_name,Manhattan,15.2145,-0.0152,11354
+XGBoost,borough_name,Queens,13.824,-0.0623,13299
+XGBoost,borough_name,Staten Island,11.7941,-0.0743,4190
+XGBoost,cat_group,1-3 Family,14.7006,-0.0819,18621
+XGBoost,cat_group,Co-op,16.0796,-0.0196,11802
+XGBoost,cat_group,Condo,12.6231,-0.0295,11973
+XGBoost,price_decile,D1,18.1301,0.1137,4265
+XGBoost,price_decile,D10,21.1458,-0.1647,4240
+XGBoost,price_decile,D2,15.9962,0.0288,4413
+XGBoost,price_decile,D3,13.5492,0.0374,4127
+XGBoost,price_decile,D4,11.2739,-0.0281,4199
+XGBoost,price_decile,D5,11.8855,-0.069,4264
+XGBoost,price_decile,D6,12.3399,-0.0807,4171
+XGBoost,price_decile,D7,13.0634,-0.0805,4381
+XGBoost,price_decile,D8,15.1984,-0.1227,4100
+XGBoost,price_decile,D9,17.4303,-0.1398,4236
+XGBoost,segment,distressed/low (bottom 5%),25.2862,0.2052,2152
+XGBoost,segment,luxury (top 5%),22.3797,-0.1895,2142
+XGBoost,segment,middle 90%,13.8299,-0.0557,38102
+LightGBM,borough_name,Bronx,16.0694,-0.0856,3144
+LightGBM,borough_name,Brooklyn,15.6359,-0.0525,10409
+LightGBM,borough_name,Manhattan,14.9655,-0.0156,11354
+LightGBM,borough_name,Queens,13.861,-0.064,13299
+LightGBM,borough_name,Staten Island,12.3805,-0.083,4190
+LightGBM,cat_group,1-3 Family,14.9629,-0.089,18621
+LightGBM,cat_group,Co-op,15.9183,-0.0194,11802
+LightGBM,cat_group,Condo,12.5413,-0.0272,11973
+LightGBM,price_decile,D1,18.1096,0.1166,4265
+LightGBM,price_decile,D10,20.6459,-0.1687,4240
+LightGBM,price_decile,D2,16.3096,0.0298,4413
+LightGBM,price_decile,D3,13.3655,0.0367,4127
+LightGBM,price_decile,D4,11.2936,-0.0341,4199
+LightGBM,price_decile,D5,12.07,-0.0703,4264
+LightGBM,price_decile,D6,12.2685,-0.084,4171
+LightGBM,price_decile,D7,13.527,-0.0899,4381
+LightGBM,price_decile,D8,15.794,-0.127,4100
+LightGBM,price_decile,D9,17.1977,-0.1394,4236
+LightGBM,segment,distressed/low (bottom 5%),25.8567,0.2141,2152
+LightGBM,segment,luxury (top 5%),23.1413,-0.1888,2142
+LightGBM,segment,middle 90%,13.9378,-0.0584,38102

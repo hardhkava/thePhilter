@@ -1,0 +1,36 @@
+model,group,RMSE_increase
+Ridge,sale_record,0.2242
+Ridge,pluto_building,0.0123
+Ridge,location,0.086
+Ridge,amenities,0.0008
+Ridge,demographics,0.036
+Ridge,macro_time,0.0002
+Ridge,past_sales,0.2226
+Decision Tree,sale_record,0.1378
+Decision Tree,pluto_building,0.042
+Decision Tree,location,0.0389
+Decision Tree,amenities,0.0048
+Decision Tree,demographics,0.0566
+Decision Tree,macro_time,-0.0002
+Decision Tree,past_sales,0.4792
+Random Forest,sale_record,0.1246
+Random Forest,pluto_building,0.0328
+Random Forest,location,0.0174
+Random Forest,amenities,0.0025
+Random Forest,demographics,0.0193
+Random Forest,macro_time,0.0002
+Random Forest,past_sales,0.4302
+XGBoost,sale_record,0.2889
+XGBoost,pluto_building,0.115
+XGBoost,location,0.0808
+XGBoost,amenities,0.0081
+XGBoost,demographics,0.0426
+XGBoost,macro_time,0.0017
+XGBoost,past_sales,0.2646
+LightGBM,sale_record,0.2584
+LightGBM,pluto_building,0.0757
+LightGBM,location,0.0621
+LightGBM,amenities,0.0056
+LightGBM,demographics,0.0445
+LightGBM,macro_time,0.0019
+LightGBM,past_sales,0.2975
