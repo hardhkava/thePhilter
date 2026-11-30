@@ -297,7 +297,7 @@ if page == "Prediction":
         st.markdown("<p class='section-title'>Recent sales nearby</p>", unsafe_allow_html=True)
         nearby_sales_map(r["nbhd"], r["cat_group"], r["lat"], r["lon"])
 
-    st.markdown("<p class='footer'>thePhilter · Hemakshi Jadeja, Hardh Kava, Aditya Bhat, Subhadeep Das</p>",
+    st.markdown("<p class='footer'>thePhilter · Hemakshi Jadeja, Aditya Bhat, Hardh Kava, Subhadeep Das</p>",
                 unsafe_allow_html=True)
 
 # =====================================================================
@@ -430,5 +430,5 @@ If the property is listed for sale, you can also enter the asking price to check
 - Prices are based on the market up to December 2024
 """)
     st.write("**Team**")
-    st.table(pd.DataFrame({"Name": ["Hemakshi Jadeja", "Hardh Kava", "Aditya Bhat", "Subhadeep Das"],
-                           "Roll No.": ["BT2024002", "BT2024041", "BT2024035", "BT2024219"]}).set_index("Name"))
+    st.table(pd.DataFrame({"Name": ["Hemakshi Jadeja", "Aditya Bhat", "Hardh Kava", "Subhadeep Das"],
+                           "Roll No.": ["BT2024002", "BT2024035", "BT2024041", "BT2024219"]}).set_index("Name"))

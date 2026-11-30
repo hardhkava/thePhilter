@@ -36,8 +36,8 @@ Data sources: [docs/DATA_SOURCES.md](docs/DATA_SOURCES.md)
 | Name | Roll No. |
 |---|---|
 | Hemakshi Jadeja | BT2024002 |
-| Hardh Kava | BT2024041 |
 | Aditya Bhat | BT2024035 |
+| Hardh Kava | BT2024041 |
 | Subhadeep Das | BT2024219 |
 
 ## Project structure

@@ -152,7 +152,7 @@ p("thePhilter", bold=True, size=24, align=WD_ALIGN_PARAGRAPH.CENTER, after=0, co
 p("Predicting Residential Sale Prices in New York City", bold=True, size=15, align=WD_ALIGN_PARAGRAPH.CENTER,
   after=4, color=NAVY)
 p("Machine Learning Project Report", italic=True, size=11, align=WD_ALIGN_PARAGRAPH.CENTER, after=2, color=GREY)
-p("Aditya Bhat (BT2024035)  ·  Hemakshi Jadeja (BT2024002)  ·  Hardh Kava (BT2024041)  ·  "
+p("Hemakshi Jadeja (BT2024002)  ·  Aditya Bhat (BT2024035)  ·  Hardh Kava (BT2024041)  ·  "
   "Subhadeep Das (BT2024219)", size=10, align=WD_ALIGN_PARAGRAPH.CENTER, after=2, color=GREY)
 p("Code: https://github.com/hardhkava/thePhilter", size=10, align=WD_ALIGN_PARAGRAPH.CENTER, after=14, color=NAVY)
 rich([("Abstract. ", True),
